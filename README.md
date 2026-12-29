@@ -35,6 +35,3 @@
 ![Claude](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-FF4500?style=for-the-badge&logoColor=white)
 ![Terminal](https://img.shields.io/badge/Terminal-4D4D4D?style=for-the-badge&logo=gnometerminal&logoColor=white)
-<div align="left">
-  <img src="https://komarev.com/ghpvc/?username=oneweeee&color=grey&style=flat-square&label=views"/>
-</div>
