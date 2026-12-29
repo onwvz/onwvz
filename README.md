@@ -25,7 +25,6 @@
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
 ![Minecraft](https://img.shields.io/badge/Minecraft-62B47A?style=for-the-badge&logo=minecraft&logoColor=white)
-![CS2](https://img.shields.io/badge/CS2-F4A000?style=for-the-badge&logo=counterstrike&logoColor=black)
 
 **Tools**
 
